@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cryptic.vault",
+      "sha256_cert_fingerprints": [
+        "EC:CB:F8:21:EB:F0:98:10:08:F7:80:E7:DB:F6:79:61:9A:55:24:DD:F3:FF:21:9D:82:C4:46:02:CD:B2:E7:6E"
+      ]
+    }
+  }
+]
